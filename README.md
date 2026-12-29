@@ -1,6 +1,6 @@
 # Diagnosed OSDD, Autism, Depression & Anxiety
-Host:
+Host: @SunflowerHusband
 
-Protector:
+Protector: @RabbidCorpse
 
-Little:
+Little: @FunfettiFreddie 
