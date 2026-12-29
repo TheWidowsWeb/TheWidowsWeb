@@ -1,6 +1,6 @@
 # Diagnosed OSDD, Autism, Depression & Anxiety
-Host: @SunflowerHusband
+Host: Arlene . Miller
 
-Protector: @RabbidCorpse
+Protector: Lee . A
 
-Little: @FunfettiFreddie 
+Little: Lauren . Miller
